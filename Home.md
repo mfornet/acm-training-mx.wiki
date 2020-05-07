@@ -1,3 +1,3 @@
-Welcome to the acmx wiki!
+# acmX
 
-See how to add a [[checker | Custom-checker]].
+-   [[ Debug a test case | Debug-Test-Case ]].
