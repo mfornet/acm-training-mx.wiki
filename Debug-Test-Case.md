@@ -4,7 +4,7 @@ To debug a program, you should use an existing vscode extension that provides de
 
 ## C++
 
-1. Install [CodeLLDB](vscode:extension/vadimcn.vscode-lldb)
+1. Install [CodeLLDB](https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb)
 2. Download custom [launch.json and tasks.json](https://gist.github.com/mfornet/83ade6849f3e8fb368a15411ab204f94)
 3. Create folder `.vscode` in your current problem/contest workspace and copy those file there.
 
