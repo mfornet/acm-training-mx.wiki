@@ -1,5 +1,3 @@
-# Debugging Solution on a Test Case
-
 To debug a program, you should use an existing vscode extension that provides debugging functionalities for your current language. Since it is expected that programs reads from standard input, you should add to the configuration the file you want to read from. acmX provides a way to select this test case easily.
 
 ## C++
