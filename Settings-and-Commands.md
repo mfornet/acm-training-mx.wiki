@@ -1,4 +1,4 @@
-## Settings
+### Settings
 
 -   **acmx.run.timeLimit** Maximum time limit in seconds to run the program on each test case.
 -   **acmx.execution.showRunIconInEditorTitleMenu** Whether to show `Run File` icon in editor title menu.
@@ -15,7 +15,7 @@
 -   **acmx.configuration.homePath** Path to store global configuration.
 -   **acmx.companion.port** Point competitive-companion service to this port.
 
-## Commands
+### Commands
 
 -   **ACMX: New Problem** Create a new problem from name.
 -   **ACMX: New Contest** Create a new contest from name and number of problems.
