@@ -86,11 +86,11 @@ In general `language` directory is located in **acmx.configuration.homePath**. B
 
 To evaluate your submission against all test cases run command: **ACMX: Run** (`Ctrl + Alt + L`). If the solution is OK, it will be reported, together with the maximum time spent among all test cases.
 
-![Ok example](../images/ok.png)
+![Ok example](wiki/images/ok.png)
 
 If the solution is incorrect the layout will be updated, and the failing test case will be shown.
 
-![Wrong Answer example](../images/wa.png)
+![Wrong Answer example](wiki/images/wa.png)
 
 Go back to the previous layout (only showing the code) using command: **ACMX: View: Code**.
 
