@@ -9,7 +9,7 @@ To use a nightly version of the extension follow this steps:
 3. Right click on the file
 4. Select `Install Extension`
 
-![Ok example](wiki/images/manual-install.png)
+![Ok example](images/manual-install.png)
 
 ## Use version from market place
 
@@ -20,4 +20,4 @@ If you want to use a version already published:
 3. Select `Install Another Version`
 4. From the dropdown menu select target version.
 
-![Ok example](wiki/images/manual-version.gif)
+![Ok example](images/manual-version.gif)
