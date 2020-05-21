@@ -19,7 +19,7 @@ To add `launch.json` and `tasks.json` automatically to all the new problem and c
 ~/.acmx/templates/tasks.json
 ```
 
-2. Open User Settings and modify `"acmx.configuration.launch"` and `"acmx.configuration.launch"` to point respectively to each file.
+2. Open User Settings and modify `"acmx.configuration.launch"` and `"acmx.configuration.tasks"` to point respectively to each file.
 
 From now on they will be added on every workspace you create from **acmX**.
 
