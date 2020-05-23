@@ -15,25 +15,25 @@ It is recommended before start using this tool for the first time to configure s
 
 To configure settings:
 
-1. Open the command pallette and run **Preferences: Open Settings (UI)**
+1. Open the command pallette (Ctrl + Shift + P) and run **Preferences: Open Settings (UI)**
 2. Type _acmx_ on the search bar and select _acmx_ to see all available settings.
 
 Settings:
 
 -   **acmx.configuration.library**: Path where all problems and contests will be created.
-    Check [Structure page](wiki/File-Structure.md) to learn how problems and contests are stored.
+    Check [[ File Structure ]] to learn how problems and contests are stored.
     `$HOME` identifier will be expanded with environment variable `HOME`.
 
 -   **acmx.template.solutionPath**: Template used to create main solution.
     Name of main solution will be the same of the name of the template in case it exists. If this field is empty it will use default c++ template.
-    The extension is used to determine the language of the program. Learn more about this in multiple language section.
+    The extension of the file is used to determine the language of the program. Learn more about this in multiple language section.
 
-    If you are using c++ this will look similar to: `/path/to/template/sol.cpp`.
-    If your template involve multiple files [check how to use it](wiki/Multiple-Languages.md).
+    If you are using c++ this will look like: `/path/to/template/sol.cpp`.
+    If your template involve multiple files [check how to use it](wiki/Multiple-Languages).
 
     <!-- TODO: Use link with anchor -->
 
-Read about [all settings](wiki/Settings-and-Commands.md).
+Read about [[ all settings | Settings And Commands ]].
 
 ## Starting a new problem
 
@@ -102,6 +102,6 @@ Possible verdicts are:
 -   _RTE_: Run Time Error. Solution exit code is not 0 in at least one test case.
 -   _FAIL_: Some other program fail to run (checker / generator / brute).
 
-By default [checker used](https://github.com/MikeMirzayanov/testlib/blob/master/checkers/wcmp.cpp) compare outputs by tokens (so extra spaces are allowed). It is possible to use [custom checkers](wiki/Custom-Checker.md).
+By default [checker used](https://github.com/MikeMirzayanov/testlib/blob/master/checkers/wcmp.cpp) compare outputs by tokens (so extra spaces are allowed). See how to use a [[ custom checker | Custom Checker ]].
 
-All submissions will use same time limit. Use setting **acmx.stress.times** to change it.
+All submissions will use same time limit. Use setting **acmx.run.timeLimit** to change it.

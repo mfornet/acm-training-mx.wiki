@@ -6,4 +6,4 @@ To stress the solution your code is compared to a correct code against a large s
 -   `gen.py` Every time this code is executed is expected to print a random testcases.
 
 <!-- Explain how to upgrade -->
-<!-- Explain how change generator / brute / checker -->
+<!-- Explain how change generator / brute / checker / main solution -->

@@ -1,15 +1,17 @@
 # Overview
 
 - [[ Getting Started | Home ]]
-- [[ Manage Test Cases ]]
+- [[ Test Cases ]]
+    - [[ Debug Test Case ]]
 - [[ Stress Testing]]
-- [[ Debug Test Case ]]
-- [[ Multiple Languages ]]
+- [[ Languages ]]
 - [[ Custom Checker ]]
+- [[ Smart Copy ]]
 
 ## FAQ
 
 - [[ Install Release ]]
 - [[ File Structure ]]
 - [[ Settings And Commands ]]
-- [[ FAQ ]]
+- [[ Useful Snippets | Snippets ]]
+    - [[ File I/O | File IO]]
