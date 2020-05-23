@@ -29,7 +29,7 @@ Settings:
     The extension of the file is used to determine the language of the program. Learn more about this in multiple language section.
 
     If you are using c++ this will look like: `/path/to/template/sol.cpp`.
-    If your template involve multiple files [[ check how to use it | Languages#multiple-files-template ]].
+    If your template involve multiple files [[ check how to use it | Templates#multiple-files-template ]].
 
 Read about [[ all settings | Settings And Commands ]].
 
@@ -51,7 +51,7 @@ Each json file contains:
 -   _preRun_: Command to be executed before running the solution. (Can be empty or missing).
 -   _run_: Command to be executed to run the solution.
 
-There are available several variables that can be used on the commands:
+There are available several flags that can be used on the commands:
 
 -   _\$CODE_: Path to the file with the source code.
 -   _\$OUTPUT_: Path to the "binary" that is going to be generated. (If any).

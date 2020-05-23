@@ -21,4 +21,4 @@
 
 In general `language` directory is located in **acmx.configuration.homePath**.
 
-<!-- Explain how change generator / brute / checker / main solution -->
+<!-- TODO: Not implemented yet. Explain how change generator / brute / checker / main solution -->
