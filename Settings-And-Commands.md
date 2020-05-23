@@ -26,3 +26,5 @@
 -   **ACMX: Stress** Run the solution against correct program using testcases from generator. Useful to find failing and corner cases.
 -   **ACMX: Upgrade** Generate relevant files to call stress.
 -   **ACMX: Compile** Compile main solution.
+
+<!-- Add link from each setting to relevant pieces in the wiki -->

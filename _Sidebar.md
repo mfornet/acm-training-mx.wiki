@@ -15,3 +15,4 @@
 - [[ Settings And Commands ]]
 - [[ Useful Snippets | Snippets ]]
     - [[ File I/O | File IO]]
+- [[ Custom Problems ]]

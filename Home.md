@@ -15,7 +15,7 @@ It is recommended before start using this tool for the first time to configure s
 
 To configure settings:
 
-1. Open the command pallette (Ctrl + Shift + P) and run **Preferences: Open Settings (UI)**
+1. Open the command palette (Ctrl + Shift + P) and run **Preferences: Open Settings (UI)**
 2. Type _acmx_ on the search bar and select _acmx_ to see all available settings.
 
 Settings:
@@ -29,9 +29,7 @@ Settings:
     The extension of the file is used to determine the language of the program. Learn more about this in multiple language section.
 
     If you are using c++ this will look like: `/path/to/template/sol.cpp`.
-    If your template involve multiple files [[ check how to use it | Languages#Multiple-Files-Template ]].
-
-    <!-- TODO: Use link with anchor -->
+    If your template involve multiple files [[ check how to use it | Languages#multiple-files-template ]].
 
 Read about [[ all settings | Settings And Commands ]].
 
