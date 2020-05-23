@@ -6,7 +6,7 @@ To debug a program, you should use an existing vscode extension that provides de
 2. Download custom [launch.json and tasks.json](https://gist.github.com/mfornet/83ade6849f3e8fb368a15411ab204f94)
 3. Create folder `.vscode` in your current problem/contest workspace and copy those file there.
 
-Make sure you use your preferred compilation line in `tasks.json`.
+Make sure you use your preferred compilation line in `tasks.json`. It is important that main solution is compiled with debug enabled, to this pass flag `-g` or `--debug`.
 
 ## Automatic debugging setup
 

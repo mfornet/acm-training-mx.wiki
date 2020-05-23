@@ -14,6 +14,10 @@ To add more test cases by hand, open the command palette and call **ACMX: Add Te
 
 To remove a test case, simply delete such files from the `testcases` folder.
 
+<!-- Gif: Create a test case. Call command. Fill test case information. Call view code again. -->
+
 ## Open test case
 
 To edit some of the existing test case use the command **ACMX: Open Test Case**. It will show a quick pick with all available test cases. After selecting one, two editor will show both `{name}.in` and `{name}.ans` for edition. After edit call **ACMX: View: Code** (Ctrl + Shift + L) to see main solution again.
+
+<!-- Gif. Open test case. Call command open. Select test case. Edit opened Test case. Call view code again. -->
