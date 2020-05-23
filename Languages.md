@@ -9,4 +9,4 @@ TODO
 <!-- TODO: Add Java -->
 <!-- TODO: Add Rust -->
 
-## Multiple files templates
+## Multiple files template

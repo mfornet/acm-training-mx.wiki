@@ -29,7 +29,7 @@ Settings:
     The extension of the file is used to determine the language of the program. Learn more about this in multiple language section.
 
     If you are using c++ this will look like: `/path/to/template/sol.cpp`.
-    If your template involve multiple files [[ check how to use it | Languages ]].
+    If your template involve multiple files [[ check how to use it | Languages#Multiple-Files-Template ]].
 
     <!-- TODO: Use link with anchor -->
 
